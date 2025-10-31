@@ -79,7 +79,7 @@ uint16_t RingBuffNumOfItems(RingBuff_t *buff)
 
 uint16_t RingBuffNumOfFreeItems(RingBuff_t *buff)
 {
-  return buff->NumOfItems - buff->Len;
+  return buff->Len - buff->NumOfItems;
 }
 
 void RingBuffClear(RingBuff_t *buff)
